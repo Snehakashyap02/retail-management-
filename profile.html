@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile - Retail Management System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: #eef2f7;
+        }
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            background: white;
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+        }
+        h2 {
+            margin-top: 0;
+            color: #0d47a1;
+        }
+        p {
+            font-size: 14px;
+            margin: 8px 0;
+        }
+        a {
+            text-decoration: none;
+            color: #1565c0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>My Profile</h2>
+    <p><strong>Username:</strong> {{ username }}</p>
+    <p><strong>Role:</strong> {{ role }}</p>
+    <p><strong>Email:</strong> (you can extend this later)</p>
+    <p style="margin-top: 20px;"><a href="/dashboard">← Back to Dashboard</a></p>
+</div>
+
+</body>
+</html>
